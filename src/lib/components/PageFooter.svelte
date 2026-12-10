@@ -5,9 +5,9 @@
 
 <footer transition:fade>
   <p>
-    Built by <a href={AUTHOR_URL} target="_blank" rel="external noreferrer"
-      >Ionut-Cristian Florescu</a
-    >.
+    Built by <a href={AUTHOR_URL} target="_blank" rel="external noreferrer">
+      Ionut-Cristian Florescu
+    </a>.
     <br />
     PocketBaseUML is
     <a href={REPO_URL} target="_blank" rel="external noreferrer">open source</a>

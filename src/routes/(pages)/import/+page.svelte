@@ -56,9 +56,9 @@
         <!-- svelte-ignore a11y_click_events_have_key_events -->
         <!-- svelte-ignore a11y_missing_attribute -->
         <!-- svelte-ignore a11y_interactive_supports_focus -->
-        <a class="load-json" role="button" onclick={() => fileInput?.click()}
-          >load them from a JSON file</a
-        >.
+        <a class="load-json" role="button" onclick={() => fileInput?.click()}>
+          load them from a JSON file
+        </a>.
       </div>
       <TextareaInput code rows={15} bind:value={code} label="Collections code" required />
       <div class="buttons">

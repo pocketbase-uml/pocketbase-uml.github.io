@@ -78,15 +78,19 @@
         use a secure tunneling service like <a
           href="https://ngrok.com/"
           target="_blank"
-          rel="external noreferrer">ngrok</a
-        > to expose your server though https;
+          rel="external noreferrer"
+        >
+          ngrok
+        </a> to expose your server though https;
       </li>
       <li>
         <a
           href="{url.replace(/\/$/, '')}/_/#/settings/export-collections"
           target="_blank"
-          rel="external noreferrer">export the collections JSON from the server</a
+          rel="external noreferrer"
         >
+          export the collections JSON from the server
+        </a>
         and paste it <a href={resolve('import')}>here</a>.
       </li>
     </ul>

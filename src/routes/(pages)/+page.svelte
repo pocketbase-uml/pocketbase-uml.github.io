@@ -25,8 +25,10 @@
       <Button
         large
         href="{resolve('view')}#{encode(JSON.stringify(example))}"
-        onclick={() => (buttonsVisible = false)}>See an example</Button
+        onclick={() => (buttonsVisible = false)}
       >
+        See an example
+      </Button>
       <Button large outlined href={resolve('import')}>Import collections</Button>
       <Button large outlined href={resolve('connect')}>Connect to a server</Button>
     </div>
